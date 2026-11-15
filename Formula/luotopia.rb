@@ -2,7 +2,7 @@ class Luotopia < Formula
   desc "Luotopia campus client for Wuhan University"
   homepage "https://www.whu.sb"
   license "MIT"
-  version "1.2.1.18"
+  version "1.4.0.20"
 
   depends_on :linux
 
@@ -15,12 +15,12 @@ class Luotopia < Formula
     depends_on "xz"
 
     on_intel do
-      url "https://github.com/ClosedWHU/Luotopia/releases/download/v1.2.1+18/luotopia-1.2.1-18-linux-x64.tar.gz"
-      sha256 "c2bbe1ad273f22b8392da418e36d486bf81b431b615e68f42fbf8b20c415d0b2"
+      url "https://github.com/ClosedWHU/Luotopia/releases/download/v1.4.0+20/luotopia-1.4.0-20-linux-x64.tar.gz"
+      sha256 "f80cb5ab10ca160f70eb88e87d44e1dddd95ffc7af1667f7d1e59eeead8fe0b1"
     end
     on_arm do
-      url "https://github.com/ClosedWHU/Luotopia/releases/download/v1.2.1+18/luotopia-1.2.1-18-linux-arm64.tar.gz"
-      sha256 "fa036884b4bf62985acf63d9e6c40f1510c642ed7787bf6dac4b4c0193b7e450"
+      url "https://github.com/ClosedWHU/Luotopia/releases/download/v1.4.0+20/luotopia-1.4.0-20-linux-arm64.tar.gz"
+      sha256 "466dd6fec1e33a20c61e49d66ebf0ec33fb5cadbd05e0d0671c81a6b4c91d1ba"
     end
   end
 
