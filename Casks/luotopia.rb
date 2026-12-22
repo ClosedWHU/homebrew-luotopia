@@ -1,8 +1,8 @@
 cask "luotopia" do
-  version "1.7.0.23"
-  sha256 "bcb1363f8f1ebbc5e44939fd3ad748a5329532ab0a2d74822faebbfd3c71d705"
+  version "1.8.1.25"
+  sha256 "716d1d906670848b0e839403b8cf1ecb52364659671aeafb8d41d30fe8577639"
 
-  url "https://github.com/ClosedWHU/Luotopia/releases/download/v1.7.0+23/luotopia-1.7.0-23-macos-arm64.dmg"
+  url "https://github.com/ClosedWHU/Luotopia/releases/download/v1.8.1+25/luotopia-1.8.1-25-macos-arm64.dmg"
   name "Luotopia"
   desc "Luotopia campus client for Wuhan University"
   homepage "https://www.whu.sb"
